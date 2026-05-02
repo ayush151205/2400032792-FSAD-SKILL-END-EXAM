@@ -131,3 +131,4 @@ This project is licensed under the MIT License.
 ---
 
 Do you want me to also add a **quick installation guide with JAR setup steps** (for someone cloning your repo), or keep it like this (self-explanatory with NetBeans)?
+"# lab-end-s74" 
